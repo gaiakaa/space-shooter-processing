@@ -22,7 +22,7 @@
 
 
 <p align="center">
-  <img src="docs/gameplay.gif" alt="Space Shooter Gameplay" width="760" />
+  <img src="docs/gameplay.gif" alt="Space Shooter Gameplay" width="50%" />
   <br />
   <sub>In-game capture showing vision-cone enemy AI, screen-wrapping movement, and shield power-ups.</sub>
 </p>
