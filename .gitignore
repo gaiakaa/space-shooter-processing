@@ -1,0 +1,16 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Processing build / export folders
+application.windows32/
+application.windows64/
+application.linux32/
+application.linux64/
+application.macosx/
+out/
+build/
+
+# Local notes
+Alunos.txt
